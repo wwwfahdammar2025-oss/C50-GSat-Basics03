@@ -12,44 +12,82 @@ namespace C50_GSat_Basics03
             string title = "clean code";
             string upperTitle = title.ToUpper();
 
-            Console.WriteLine(title);       // clean code
-            Console.WriteLine(upperTitle);  // CLEAN CODE
+            Console.WriteLine(title);       
+            Console.WriteLine(upperTitle);  
         }
         static void Question2()
         {
             Console.WriteLine("--- Question 2 ---");
-
-            // Question 2:
             // Declare two separate string variables, both set to the literal "Clean Code".
             // Use ReferenceEquals() to check if they point to the same object in memory.
             string book1 = "Clean Code";
             string book2 = "Clean Code";
 
-            Console.WriteLine(object.ReferenceEquals(book1, book2)); // True
+            Console.WriteLine(object.ReferenceEquals(book1, book2)); 
 
-            // The result is True because identical string literals share one object in memory (string interning).
         }
 
         static void Questions3And4()
         {
             Console.WriteLine("--- Questions 3 and 4 ---");
 
-            // Question 3:
             // Create a StringBuilder, Append() the text "Book List", then Append() " - Updated"
             // onto the same object. Print the final result.
+
             StringBuilder builder = new StringBuilder();
             builder.Append("Book List");
             builder.Append(" - Updated");
 
-            Console.WriteLine(builder.ToString()); // Book List - Updated
+            Console.WriteLine(builder.ToString()); 
 
-            // Question 4:
             // Using the StringBuilder from the question above, use Replace() to change
             // "Book List" into "Library". Print the result.
             builder.Replace("Book List", "Library");
 
-            Console.WriteLine(builder.ToString()); // Library - Updated
+            Console.WriteLine(builder.ToString()); 
         }
+
+        static void Question5()
+        {
+            Console.WriteLine("--- Question 5 ---");
+
+            // Given string title = "Clean Code"; and int pages = 464;, build the sentence
+            // "Book: Clean Code, Pages: 464" using the + operator.
+            string title = "Clean Code";
+            int pages = 464;
+
+            string sentence = "Book: " + title + ", Pages: " + pages;
+
+            Console.WriteLine(sentence);
+        }
+
+        static void Question6()
+        {
+            Console.WriteLine("--- Question 6 ---");
+
+            // Build the same sentence as above, but using string interpolation ($"...").
+            string title = "Clean Code";
+            int pages = 464;
+
+            string sentence = $"Book: {title}, Pages: {pages}";
+
+            Console.WriteLine(sentence); 
+        }
+
+        static void Question7()
+        {
+            Console.WriteLine("--- Question 7 ---");
+
+            // Build the same sentence again, but using string.Format().
+            string title = "Clean Code";
+            int pages = 464;
+
+            string sentence = string.Format("Book: {0}, Pages: {1}", title, pages);
+
+            Console.WriteLine(sentence); 
+        }
+
+
 
 
 
@@ -59,7 +97,10 @@ namespace C50_GSat_Basics03
             Question1();
             Question2();
             Questions3And4();
+            Question5();
+            Question6();
+            Question7();
 
-        }
+            }
     }
 }
