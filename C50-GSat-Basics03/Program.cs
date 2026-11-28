@@ -223,6 +223,73 @@ namespace C50_GSat_Basics03
         }
 
 
+        static void Question16()
+        {
+            Console.WriteLine("--- Question 16 ---");
+
+            // Question 16:
+            // Using the same books array, loop through it and print each title,
+            // but stop completely (break) once you reach "Refactoring".
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            foreach (string book in books)
+            {
+                if (book == "Refactoring")
+                {
+                    break;
+                }
+
+                Console.WriteLine(book);
+            }
+        }
+
+        static void Question17()
+        {
+            Console.WriteLine("--- Question 17 ---");
+
+            // Question 17:
+            // Using the same books array, print every title except "The Pragmatic Programmer"
+            // (skip it with continue, don't stop the loop).
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            foreach (string book in books)
+            {
+                if (book == "The Pragmatic Programmer")
+                {
+                    continue;
+                }
+
+                Console.WriteLine(book);
+            }
+        }
+
+        static void Question18()
+        {
+            Console.WriteLine("--- Question 18 ---");
+
+            // Question 18:
+            // Write a method PrintFirstBook() that prints the first book in the books array.
+            // If the array is empty, use return to exit the method early instead of printing anything.
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            string[] emptyBooks = { };
+
+            PrintFirstBook(books);
+            PrintFirstBook(emptyBooks);
+        }
+
+        static void PrintFirstBook(string[] books)
+        {
+            if (books.Length == 0)
+            {
+                return;
+            }
+
+            Console.WriteLine(books[0]);
+        }
+
+
+
+
 
 
 
@@ -244,6 +311,9 @@ namespace C50_GSat_Basics03
             Question13();
             Question14();
             Question15();
+            Question16();
+            Question17();
+            Question18();
         }
     }
 }
