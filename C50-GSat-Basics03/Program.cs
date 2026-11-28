@@ -175,6 +175,53 @@ namespace C50_GSat_Basics03
             }
         }
 
+        static void Question13()
+        {
+            Console.WriteLine("--- Question 13 ---");
+
+            // Question 13:
+            // Using the same books array, use a while loop to print every book title.
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            int index = 0;
+            while (index < books.Length)
+            {
+                Console.WriteLine(books[index]);
+                index++;
+            }
+        }
+
+        static void Question14()
+        {
+            Console.WriteLine("--- Question 14 ---");
+
+            // Question 14:
+            // Write a do-while loop that prints "Checking book..." exactly 3 times.
+            int count = 0;
+
+
+            do
+            {
+                Console.WriteLine("Checking book...");
+                count++;
+            }
+            while (count < 3);
+        }
+
+        static void Question15()
+        {
+            Console.WriteLine("--- Question 15 ---");
+
+            // Question 15:
+            // Using the same books array, use a foreach loop to print every book title.
+            string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+
+            foreach (string book in books)
+            {
+                Console.WriteLine(book);
+            }
+        }
+
 
 
 
@@ -194,7 +241,9 @@ namespace C50_GSat_Basics03
             Question10();
             Question11();
             Question12();
-
+            Question13();
+            Question14();
+            Question15();
         }
     }
 }
